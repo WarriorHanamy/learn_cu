@@ -1,0 +1,6 @@
+# Jetson/Orin (L4T R36.4.x) with CUDA 12.6 driver
+# Keep cuda-python aligned with the driver CUDA version.
+# TensorRT comes from JetPack apt packages (python3-libnvinfer), not pip.
+
+cuda-python==12.6.*
+cuda-bindings==12.6.*
